@@ -7,7 +7,7 @@
   - [[Writing Your First Patch (Quickstart)]]
 
 - Patch Script Language
-  - [[Patch Script Language (Reference)]]
+  - [[Writing Patch Rules (Syntax Guide)]]
   - [[Record Definition (selectors)]]
   - [[Condition Filters]]
   - [[Fields & Data Types]]
