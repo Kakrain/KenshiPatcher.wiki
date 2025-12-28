@@ -8,7 +8,7 @@
   - [[Record Definition]]
   - [[Fields & Data Types]]
   - [[Condition Filters]]
-  - [[Actions]]
+  - [[Procedures]]
   - [[Debugging Errors]]
 - [[Examples & Use Cases]]
 - [[FAQ]]
