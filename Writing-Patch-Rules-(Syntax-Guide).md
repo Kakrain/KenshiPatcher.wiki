@@ -286,7 +286,3 @@ towns ~> AddExtraData(squads,"bar squads")
 ```
 
 ---
-
-## Next Page
-
-➡ Patch Function Library (All Commands)
