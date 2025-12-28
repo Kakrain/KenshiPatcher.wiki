@@ -41,19 +41,27 @@ KenshiPatcher will automatically detect your Kenshi installation —> any folder
 ---
 ## First Launch
 
+![mainwindow](https://github.com/user-attachments/assets/db53d7c5-6020-4d49-af5a-400471f938e9)
+
 When the tool opens, you will see:
 
-- All installed mods
-- Any `.patch` files found
+- Kenshi Directory text field with a **Browse** button
+- Steam Directory text field with a **Browse** button
+- All installed mods with Patch status '-'
+- Any `.patch` files found with status either `not patched` or `patched already`
+- A **Open Mod Directory** button
+- A **Open Steam Link** button
+- A **Copy to GameDir** button
+- A **Show Log** button
 - A **Patch it!** button
 
-> Just select the mod and click the button.
+> Just select the mod and click the **Patch it!** button.
 
 ---
 
 ## Using an Existing Patch (Players)
 
-1️⃣ Enable the patch mod in the Kenshi Launcher  
+1️⃣ Enable the patch mod in the Kenshi Launcher and press `save config`
 2️⃣ Run KenshiPatcher:
 
 ```
@@ -67,48 +75,42 @@ KenshiPatcher.exe
 Patch it!
 ```
 
-A **new mod** will be generated with the results.
-
-Enable that new mod in Kenshi → play!
+The **new mod** will be generated with the results.  
 
 ---
 
-## What Happens to Original Mods?
+## 🔄 What Happens When You Patch
 
-KenshiPatcher never edits original data.
-
-The tool automatically preserves input mods like this:
+1. KenshiPatcher reads all **active** mods and basegame data  
+2. The original `.mod` file is preserved:
 
 ```
-mymod.mod        → original input
-mymod.unpatched  → preserved backup
-mymod.patched.mod → enable this in Kenshi
+mymod.unpatched
 ```
 
-You can safely rerun patching — it always starts clean.
+3. A new version with rule-based changes replaces it:
+
+```
+mymod.mod
+```
+
+✔ Original data is never modified  
+✔ Safe to rerun patching any time  
+✔ Load order is respected  
+✔ All changes are stored inside the **patch mod**, not any other mods
 
 ---
 
-## Where Does the Output Go?
+## 🧪 Testing the Output
 
-Next to the original `.mod` file:
+Enable the patched mod in the Kenshi Launcher if needed.
 
-```
-<Same Folder>\mymod.patched.mod
-```
-
-You may rename the output mod if you want.
+If you want to tweak something:
+- Edit `mymod.patch`
+- Press “Patch It!” again
 
 ---
 
-## Troubleshooting
+## ➜ Next Step
 
-| Problem | Cause | Fix |
-|--------|-------|-----|
-| Mods not listed | Kenshi install not found | Run Kenshi once OR set path manually |
-| Patch fails immediately | No `.patch` file found | Ensure base names match exactly |
-| Red error messages | Script issue | See **Debugging Errors** page |
-
----
-
-KenshiPatcher only generates patch mods — once enabled, it has finished its job.
+Continue to **Getting Started**.
