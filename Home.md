@@ -1,6 +1,6 @@
 # KenshiPatcher Documentation
 
-Welcome to KenshiPatcher!
+Welcome to KenshiPatcher!  
 KenshiPatcher is a tool that **automates** Kenshi mod editing through a small scripting language.
 Instead of manually hunting down every conflict in FCS to end up with a patch that applies to a specific group of mods, you write **rules**, and KenshiPatcher applies them to every relevant record across all your active mods.
 These rules can be applied to any other load order, new mods? no problem, same rules apply.
@@ -18,8 +18,8 @@ These rules can be applied to any other load order, new mods? no problem, same r
 ## What Can It Do?
 
 🔹 Make your mod compatible with any other mod  
-🔹 Apply balance changes everywhere
-🔹 Modify records based on conditions
+🔹 Apply balance changes everywhere  
+🔹 Modify records based on conditions  
 🔹 Create new records and customize in bulk  
 🔹 Automate boring, repetitive FCS tasks  
 🔹 Generate overhauls which apply to any mod load order
