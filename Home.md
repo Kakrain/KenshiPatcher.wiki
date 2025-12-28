@@ -10,7 +10,7 @@ These rules can be applied to any other load order, new mods? no problem, same r
 ✔ Outputs a **new mod** -> original mods stay untouched  
 ✔ Designed for mass-editing and compatibility automation  
 
-> You don’t manually generate the mod
+> You don’t manually generate the mod 
 > you describe **intent**, and KenshiPatcher handles the implementation.
 
 ---
