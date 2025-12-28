@@ -1,5 +1,3 @@
-# Writing Patch Rules (Syntax Guide)
-
 This page explains the full scripting language used by KenshiPatcher `.patch` files.
 
 It is designed for mod creators — not typical users.
