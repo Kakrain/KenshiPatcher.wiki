@@ -270,19 +270,19 @@ Stops execution if:
 
 ```
 ; Definitions
-humans := (RACE|isHumanoid)
+races := (all)(A:RACE|!isRemoved())
 
 ; Extraction
-humanoids <<< (RACE|hasTag("humanoid"))
+intelligents <<< (all)(A:RACE|!GetField("dumb"))
 
 ; Apply to all
 humans -> AddExtraData(hairs)
 
 ; Apply paired
-humans ~> SetField("speed", x => x + 1)
-
+towns ~> AddExtraData(squads,"bar squads") 
+(each towns[i] will get squads[i] as ExtraData in bar squads)
 ; Debug
-@Print(humans)
+@Print(races)
 ```
 
 ---
