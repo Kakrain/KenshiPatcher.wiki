@@ -1,0 +1,14 @@
+- [[Home]]
+- What Is KenshiPatcher?
+- Getting Started
+  - [[Installation & Setup]]
+  - [[Using Existing Patches]]
+  - [[Writing Your First Patch]]
+- Patch Script Language
+  - [[Record Definition]]
+  - [[Fields & Data Types]]
+  - [[Condition Filters]]
+  - [[Actions]]
+  - [[Debugging Errors]]
+- [[Examples & Use Cases]]
+- [[FAQ]]
