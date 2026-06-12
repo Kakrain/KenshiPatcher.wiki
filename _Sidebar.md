@@ -1,7 +1,7 @@
 - [[Home]]
 
 - Getting Started
-  - [[What Is KenshiPatcher?]]
+  - [[What Is KenshiPatcher]]
   - [[Installation & Setup]]
   - [[Using Existing Patches]]
   - [[Writing Your First Patch (Quickstart)]]
