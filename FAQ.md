@@ -1,7 +1,5 @@
 # KenshiPatcher FAQ
 
-## Error Messages and Startup
-
 ### Q: I get the error `Error getting mod file path for...` — what do I do?
 
 **A:** Usually nothing.

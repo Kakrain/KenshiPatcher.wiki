@@ -130,7 +130,8 @@ Use when you want exclusive subsets.
 ```
 A->SetText(x=>x + " you know? ")
 ```
-
+Here, it modifies every text (text0, text1, text2,...etc)
+to append " you know? " at the end to every text
 ---
 
 ## Functions

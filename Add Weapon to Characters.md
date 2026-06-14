@@ -70,6 +70,7 @@ holy_characters->AddExtraData(sword,"weapons",[1,0,100])
 
 hasAnyAsExtraData is a function that requires a record group (this time only holy_flame) and a category as string ("inventory") and returns true if any in the record group is referenced in that category
 AddExtraData is a function that requires a record group (this time sword only) a category ("inventory") and sometimes a vector of 3 integers as arguments "[1,0,100]"
+
 ---
 
 Rerun this Patch with KenshiPatcher.

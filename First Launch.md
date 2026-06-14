@@ -6,7 +6,7 @@ During this process, a progress bar is shown at the bottom of the window.
 
 Wait until the progress bar reaches 100% before attempting to patch mods.
 
-⚠️ KenshiPatcher is still processing mod data while the bar is filling. Attempting to patch before processing completes may produce incomplete results. ⚠️
+⚠️ KenshiPatcher is still processing mod data while the bar is filling. Attempting to patch before processing completes may produce incomplete results.
 
 <p align="center">
   <img src="images/KP2.png" width="350">
@@ -22,7 +22,7 @@ Wait until the progress bar reaches 100% before attempting to patch mods.
 - Green checkmark → Mod is selected
 
 <p align="center">
-  <img src="images/KPUI2.png" width="350">
+  <img src="images/kpUI2.png" width="350">
 </p>
 
 ---
@@ -34,7 +34,7 @@ Wait until the progress bar reaches 100% before attempting to patch mods.
 - `-` → Not a KenshiPatcher patch
 
 <p align="center">
-  <img src="images/KPUI3.png" width="350">
+  <img src="images/kpUI3.png" width="350">
 </p>
 
 ---
