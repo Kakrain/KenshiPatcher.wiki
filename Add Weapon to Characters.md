@@ -28,7 +28,6 @@ Some CHARACTERs have this item referenced in its `inventory`
   <img src="images/FCS6.png" height="350">
 </p>
 
-
 So, let's cook!
 
 ## Step 1 -> Select the single items
@@ -42,13 +41,12 @@ holy_flame:=(all)(E:ITEM|GetField("_stringId_")=="42322-changes_otto.mod")
 
 What this does:
 
-| Text | Meaning |
-|------|---------|
-| (MySuperWeapon.mod) | This time, i don't want to search everywhere, just in my mod.  |
-| E:| I only need 1 record, so only returns the first record it finds |
-| GetField("\_stringId\_") | searches specifically for the string id. |
-  
- 
+| Text                     | Meaning                                                         |
+| ------------------------ | --------------------------------------------------------------- |
+| (MySuperWeapon.mod)      | This time, i don't want to search everywhere, just in my mod.   |
+| E:                       | I only need 1 record, so only returns the first record it finds |
+| GetField("\_stringId\_") | searches specifically for the string id.                        |
+
 If everything is correct, the log should tell you, you found 1 record of each:
 
 <p align="center">
@@ -57,9 +55,9 @@ If everything is correct, the log should tell you, you found 1 record of each:
 
 ---
 
-##  Step 2 -> Select Characters
+## Step 2 -> Select Characters
 
-This time we will add an additional line:
+This time we will add a couple of additional lines:
 
 ```
 sword:=(MySuperWeapon.mod)(E:WEAPON|GetField("_stringId_")=="10-MySuperWeapon.mod")
@@ -91,4 +89,3 @@ This way, you could create a mod with a new weapon, and add it to all relevant v
 2. Ensure **MySuperWeapon** is enabled  
 3. Start the game  
 4. Check all holy characters.
-
