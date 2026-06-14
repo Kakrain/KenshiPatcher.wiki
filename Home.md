@@ -1,59 +1,58 @@
 # KenshiPatcher Documentation
 
+<p align="center">
+  <img src="images/KPiconT.png" width="100">
+</p>
+
 Welcome to KenshiPatcher!  
-KenshiPatcher is a tool that **automates** Kenshi mod editing through a small scripting language.
-Instead of manually hunting down every conflict in FCS to end up with a patch that applies to a specific group of mods, you write **rules**, and KenshiPatcher applies them to every relevant record across all your active mods.
-These rules can be applied to any other load order, new mods? no problem, same rules apply.
+KenshiPatcher is a tool that automates Kenshi mod patching using a rule-based scripting system.
+Instead of manually editing mods in the FCS, you define rules that are applied across all enabled mods, producing a new compatible output mod.
+The same rules work across any load order.
 
-✔ Load-order aware  
-✔ Works with *any* mods you enable  
-✔ Outputs a **new mod** -> original mods stay untouched  
-✔ Designed for mass-editing and compatibility automation  
-
-> You don’t manually generate the mod  
-> you describe **intent**, and KenshiPatcher handles the implementation.
+## Core Features
+- Load-order aware patching
+- Works with any mod setup
+- Generates a new mod (originals untouched)
 
 ---
 
 ## What Can It Do?
 
-🔹 Make your mod compatible with any other mod  
-🔹 Apply balance changes everywhere  
-🔹 Modify records based on conditions  
-🔹 Create new records and customize in bulk  
-🔹 Automate boring, repetitive FCS tasks  
-🔹 Generate overhauls which apply to any mod load order
+- Apply balance changes across entire mod lists
+- Modify records conditionally
+- Automate repetitive FCS work
+- Build reusable patch systems
 
 If you’ve ever thought *“I wish someone made a patch for this”* —  
 **now you can make that patch once**, and it works on *any* mod list.
+<p align="center">
+  <img src="images/kpUI.png" width="300">
+</p>
 
 ---
 
-## Who Is This For?
+## Quick Links
 
-| User Type | What KenshiPatcher Helps With |
-|----------|------------------------------|
-| Players | Run pre-made patches effortlessly |
-| Modders | Write reusable **programmatic patches** |
-| Modpack creators | Guarantee compatibility with large mod lists |
-
----
-
-## Quick Links (Start Here)
-
-- **Getting Started**
-  - [[What Is KenshiPatcher?]]
-  - [[Installation & Setup]]
+### Getting Started
+  - [[What Is KenshiPatcher]]
+  - [[Setup]]
+  - [[First Launch]]
   - [[Using Existing Patches]]
-  - [[Writing Your First Patch (Quickstart)]]
 
-- **Learn the Language**
-  - [[Patch Script Language (Reference)]]
-  - [[Record Definition (selectors)]]
-  - [[Condition Filters]]
-  - [[Fields & Data Types]]
+### Start cooking
+  - [[Writing Your First Patch]]
+  - [[Change Prices to Aid Items]]
+  - [[Add Weapon to Characters]]
+
+### In Depth Syntax
+  - [[Language Reference]]
+  - [[Boolean Functions]]
+  - [[Utility Functions]]
   - [[Procedures]]
-  - [[Debugging Errors]]
+  - [[Global Functions]]
 
-- [[Examples & Use Cases]]
-- [[FAQ]]
+### Help
+  - [[Debug]]
+  - [[FAQ]]
+  
+  

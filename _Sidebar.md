@@ -2,18 +2,22 @@
 
 - Getting Started
   - [[What Is KenshiPatcher]]
-  - [[Installation & Setup]]
+  - [[Setup]]
+  - [[First Launch]]
   - [[Using Existing Patches]]
-  - [[Writing Your First Patch (Quickstart)]]
 
-- Patch Script Language
-  - [[Writing Patch Rules (Syntax Guide)]]
-  - [[Record Definition (selectors)]]
-  - [[Condition Filters]]
-  - [[Fields & Data Types]]
+- Cookbook
+  - [[Writing Your First Patch]]
+  - [[Change Prices to Aid Items]]
+  - [[Add Weapon to Characters]]
+
+- Patch Language
+  - [[Language Reference]]
+  - [[Boolean Functions]]
+  - [[Utility Functions]]
   - [[Procedures]]
-  - [[Debugging Errors]]
+  - [[Global Functions]]
 
-- [[Examples & Use Cases]]
-
-- [[FAQ]]
+- Support
+  - [[Debug]]
+  - [[FAQ]]
