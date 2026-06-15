@@ -23,6 +23,8 @@ You observe that Aid items have field "item function" as ITEM_FIRSTAID, ITEM_MED
 these are enums, internally these enums are saved as integer numbers which start from 0.
 So, as shown in the image, ITEM_FIRSTAID corresponds to 1, ITEM_MEDRIGGING corresponds to 2, and ITEM_ROBOTREPAIR corresponds to 12.
 
+This is however not always the case with enums. Using KenshiUtilities or @Print and @InspectRecord is always recommended, for example slot ATTACH_BELT is 14 even though if you looked at is position you would think is 3.
+
 <p align="center">
   <img src="images/FCS3.png" height="350">
 </p>
