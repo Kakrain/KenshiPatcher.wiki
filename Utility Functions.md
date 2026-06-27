@@ -19,3 +19,5 @@
 | `GetSkeletonLink(fullpath:string)`                                         | open this mesh file, and searches for the skeleton link                                                                            |
 | `Any(A:array,f:lambda):bool`                                     			 | return true if for any A[i] of the array f(A[i]) is true otherwise false                                                           |
 | `All(A:array,f:lambda):bool`                                     			 | return false if for any A[i] of the array f(A[i]) is false otherwise true                                                          |
+| `RegexMatch(input:string, pattern:string):bool`                                     			 | return true if the string matches the regex pattern                                                          |
+| `Replace(fullstring:string,search:string,replace:string,optional ignore_case:bool):string`      | return the fullstring but with all instances of search replaced by replace, if ignore_case is true, the replacement will be done ignoring case      |
