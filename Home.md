@@ -50,7 +50,16 @@ If you’ve ever thought *“I wish someone made a patch for this”* —
   - [[Utility Functions]]
   - [[Procedures]]
   - [[Global Functions]]
+  
+### Variable Types
+  - [[Types in FCS]]
+  - [[Boolean]]
+  - [[Long]]
+  - [[Mesh files]]
 
+### Miscellaneous
+  - [[Open Mesh File in Blender]]
+  
 ### Help
   - [[Debug]]
   - [[FAQ]]

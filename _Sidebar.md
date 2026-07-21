@@ -17,7 +17,16 @@
   - [[Utility Functions]]
   - [[Procedures]]
   - [[Global Functions]]
+  
+- Variable Types
+  - [[Types in FCS]]
+  - [[Boolean]]
+  - [[Long]]
+  - [[Mesh files]]
 
+- Miscellaneous
+  - [[Open Mesh File in Blender]]
+  
 - Support
   - [[Debug]]
   - [[FAQ]]
